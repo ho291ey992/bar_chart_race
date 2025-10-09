@@ -19,7 +19,9 @@ conda env create -f environment.yml
 - 啟動環境並執行 `python create_bar_chart_race_plots.py` 就能在專案資料夾建立 `bar_chart_race_votes.html` 與 `bar_chart_race_confirmed.html`
 
 ## 成品
+
 - [bar_chart_race_votes](https://ho291ey992.github.io/bar_chart_race/bar_chart_race_votes.html) <br>
 - [bar_chart_race_confirmed](https://ho291ey992.github.io/bar_chart_race/bar_chart_race_confirmed.html)
+
 
 
